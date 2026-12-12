@@ -50,7 +50,7 @@ export function OrderPage({shop, checkout = false}) {
             <label className="col-md-6">Телефон<input name="phone" className="form-control" type="tel" inputMode="tel" pattern="[0-9]{10}" placeholder="9001234567" required/><span className="invalid-feedback">Введите 10 цифр.</span></label>
             <label className="col-md-6">Электронная почта<input name="email" className="form-control" type="email" required autoComplete="email"/><span className="invalid-feedback">Введите корректную почту.</span></label>
             {delivery !== 'pickup' && <label className="col-md-6">Адрес<input name="address" className="form-control" required minLength={5} autoComplete="street-address"/><span className="invalid-feedback">Введите адрес доставки.</span></label>}
-            <label className="col-12"><input type="checkbox" required className="form-check-input me-2"/>Подтверждаю учебное оформление<span className="invalid-feedback">Поставьте галочку для продолжения.</span></label>
+            <label className="col-12"><input type="checkbox" required className="form-check-input me-2"/>Подтверждаю оформление<span className="invalid-feedback">Поставьте галочку для продолжения.</span></label>
           </div>
           {validated && !lines.length && <p className="text-danger mt-3 mb-0" role="alert">Добавьте товар в корзину.</p>}
         </form>}
