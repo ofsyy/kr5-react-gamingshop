@@ -19,7 +19,7 @@ export function OrderPage({shop, checkout = false}) {
   }
 
   if (checkout && success) return <main className="section container" id="content">
-    <h1 className="section__title">Учебный заказ оформлен</h1>
+    <h1 className="section__title">Заказ оформлен</h1>
     <div className="alert alert-success" role="status">Форма проверена. Корзина очищена.</div>
     <a href="#/catalog" className="btn btn--gold rounded-pill">Вернуться в каталог</a>
   </main>;
@@ -78,7 +78,7 @@ export function OrderPage({shop, checkout = false}) {
           </form>
           {totals.discount > 0 && <div className="summary__row"><span>Скидка по промокоду</span><span>−{money(totals.discount)}</span></div>}
           <div className="summary__total"><strong>Итого</strong><strong className="summary__price" data-order-total>{money(totals.total)}</strong></div>
-          {checkout ? <button type="submit" form="checkout-form" className="btn btn--gold rounded-pill mt-3">Оформить учебный заказ</button>
+          {checkout ? <button type="submit" form="checkout-form" className="btn btn--gold rounded-pill mt-3">Оформить заказ</button>
             : lines.length > 0 && <a className="btn btn--gold rounded-pill mt-3" href="#/order">Перейти к оформлению</a>}
         </section>
       </div>
